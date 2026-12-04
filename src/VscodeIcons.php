@@ -31,6 +31,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-access2 */
     case FileTypeAccess2 = 'vscode-icons:file-type-access2';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-accessibility */
+    case FileTypeAccessibility = 'vscode-icons:file-type-accessibility';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-actionscript */
     case FileTypeActionscript = 'vscode-icons:file-type-actionscript';
 
@@ -406,6 +409,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-cfm2 */
     case FileTypeCfm2 = 'vscode-icons:file-type-cfm2';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-changelog */
+    case FileTypeChangelog = 'vscode-icons:file-type-changelog';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-changelogen */
     case FileTypeChangelogen = 'vscode-icons:file-type-changelogen';
 
@@ -475,6 +481,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-codemagic */
     case FileTypeCodemagic = 'vscode-icons:file-type-codemagic';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-codeofconduct */
+    case FileTypeCodeofconduct = 'vscode-icons:file-type-codeofconduct';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-codeowners */
     case FileTypeCodeowners = 'vscode-icons:file-type-codeowners';
 
@@ -516,6 +525,9 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-context7 */
     case FileTypeContext7 = 'vscode-icons:file-type-context7';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-contributing */
+    case FileTypeContributing = 'vscode-icons:file-type-contributing';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-convex */
     case FileTypeConvex = 'vscode-icons:file-type-convex';
@@ -1027,6 +1039,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-git2 */
     case FileTypeGit2 = 'vscode-icons:file-type-git2';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-githubactions */
+    case FileTypeGithubactions = 'vscode-icons:file-type-githubactions';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-gitlab */
     case FileTypeGitlab = 'vscode-icons:file-type-gitlab';
 
@@ -1125,6 +1140,9 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-greenkeeper */
     case FileTypeGreenkeeper = 'vscode-icons:file-type-greenkeeper';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-greptile */
+    case FileTypeGreptile = 'vscode-icons:file-type-greptile';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-gridsome */
     case FileTypeGridsome = 'vscode-icons:file-type-gridsome';
@@ -1411,8 +1429,14 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-karma */
     case FileTypeKarma = 'vscode-icons:file-type-karma';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-kdl */
+    case FileTypeKdl = 'vscode-icons:file-type-kdl';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-key */
     case FileTypeKey = 'vscode-icons:file-type-key';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-keystatic */
+    case FileTypeKeystatic = 'vscode-icons:file-type-keystatic';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-kitchenci */
     case FileTypeKitchenci = 'vscode-icons:file-type-kitchenci';
@@ -1428,6 +1452,9 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-knip */
     case FileTypeKnip = 'vscode-icons:file-type-knip';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-ko */
+    case FileTypeKo = 'vscode-icons:file-type-ko';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-kodiak */
     case FileTypeKodiak = 'vscode-icons:file-type-kodiak';
@@ -1570,6 +1597,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-copilot */
     case FileTypeLightCopilot = 'vscode-icons:file-type-light-copilot';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-crowdin */
+    case FileTypeLightCrowdin = 'vscode-icons:file-type-light-crowdin';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-crystal */
     case FileTypeLightCrystal = 'vscode-icons:file-type-light-crystal';
 
@@ -1642,6 +1672,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-font */
     case FileTypeLightFont = 'vscode-icons:file-type-light-font';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-fossa */
+    case FileTypeLightFossa = 'vscode-icons:file-type-light-fossa';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-gamemaker2 */
     case FileTypeLightGamemaker2 = 'vscode-icons:file-type-light-gamemaker2';
 
@@ -1695,6 +1728,9 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-jsonld */
     case FileTypeLightJsonld = 'vscode-icons:file-type-light-jsonld';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-keystatic */
+    case FileTypeLightKeystatic = 'vscode-icons:file-type-light-keystatic';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-light-kite */
     case FileTypeLightKite = 'vscode-icons:file-type-light-kite';
@@ -2230,6 +2266,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-neo4j */
     case FileTypeNeo4j = 'vscode-icons:file-type-neo4j';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-neon */
+    case FileTypeNeon = 'vscode-icons:file-type-neon';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-nest-adapter-js */
     case FileTypeNestAdapterJs = 'vscode-icons:file-type-nest-adapter-js';
 
@@ -2563,6 +2602,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-opam */
     case FileTypeOpam = 'vscode-icons:file-type-opam';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-openapi */
+    case FileTypeOpenapi = 'vscode-icons:file-type-openapi';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-opencl */
     case FileTypeOpencl = 'vscode-icons:file-type-opencl';
 
@@ -2875,6 +2917,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-pyinstaller */
     case FileTypePyinstaller = 'vscode-icons:file-type-pyinstaller';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-pylint */
+    case FileTypePylint = 'vscode-icons:file-type-pylint';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-pypi */
     case FileTypePypi = 'vscode-icons:file-type-pypi';
 
@@ -3097,6 +3142,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-ruby */
     case FileTypeRuby = 'vscode-icons:file-type-ruby';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-rubygems */
+    case FileTypeRubygems = 'vscode-icons:file-type-rubygems';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-ruff */
     case FileTypeRuff = 'vscode-icons:file-type-ruff';
 
@@ -3157,11 +3205,17 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-search-result */
     case FileTypeSearchResult = 'vscode-icons:file-type-search-result';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-security */
+    case FileTypeSecurity = 'vscode-icons:file-type-security';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-seedkit */
     case FileTypeSeedkit = 'vscode-icons:file-type-seedkit';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-semanticrelease */
     case FileTypeSemanticrelease = 'vscode-icons:file-type-semanticrelease';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-semgrep */
+    case FileTypeSemgrep = 'vscode-icons:file-type-semgrep';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-sentry */
     case FileTypeSentry = 'vscode-icons:file-type-sentry';
@@ -3409,6 +3463,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-tamagui */
     case FileTypeTamagui = 'vscode-icons:file-type-tamagui';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-tanstack-router */
+    case FileTypeTanstackRouter = 'vscode-icons:file-type-tanstack-router';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-taplo */
     case FileTypeTaplo = 'vscode-icons:file-type-taplo';
 
@@ -3468,6 +3525,9 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-thinkscript */
     case FileTypeThinkscript = 'vscode-icons:file-type-thinkscript';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-tidelift */
+    case FileTypeTidelift = 'vscode-icons:file-type-tidelift';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-tiltfile */
     case FileTypeTiltfile = 'vscode-icons:file-type-tiltfile';
@@ -4297,6 +4357,12 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-fonts-opened */
     case FolderTypeFontsOpened = 'vscode-icons:folder-type-fonts-opened';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-forgejo */
+    case FolderTypeForgejo = 'vscode-icons:folder-type-forgejo';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-forgejo-opened */
+    case FolderTypeForgejoOpened = 'vscode-icons:folder-type-forgejo-opened';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-frontcommerce */
     case FolderTypeFrontcommerce = 'vscode-icons:folder-type-frontcommerce';
 
@@ -4339,11 +4405,23 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-github-opened */
     case FolderTypeGithubOpened = 'vscode-icons:folder-type-github-opened';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-githubactions */
+    case FolderTypeGithubactions = 'vscode-icons:folder-type-githubactions';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-githubactions-opened */
+    case FolderTypeGithubactionsOpened = 'vscode-icons:folder-type-githubactions-opened';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-gitlab */
     case FolderTypeGitlab = 'vscode-icons:folder-type-gitlab';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-gitlab-opened */
     case FolderTypeGitlabOpened = 'vscode-icons:folder-type-gitlab-opened';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-globals */
+    case FolderTypeGlobals = 'vscode-icons:folder-type-globals';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-globals-opened */
+    case FolderTypeGlobalsOpened = 'vscode-icons:folder-type-globals-opened';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-godot */
     case FolderTypeGodot = 'vscode-icons:folder-type-godot';
@@ -4362,6 +4440,12 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-graphql-opened */
     case FolderTypeGraphqlOpened = 'vscode-icons:folder-type-graphql-opened';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-greptile */
+    case FolderTypeGreptile = 'vscode-icons:folder-type-greptile';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-greptile-opened */
+    case FolderTypeGreptileOpened = 'vscode-icons:folder-type-greptile-opened';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-grok */
     case FolderTypeGrok = 'vscode-icons:folder-type-grok';
@@ -4579,6 +4663,12 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-mysql-opened */
     case FolderTypeLightMysqlOpened = 'vscode-icons:folder-type-light-mysql-opened';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-netlify */
+    case FolderTypeLightNetlify = 'vscode-icons:folder-type-light-netlify';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-netlify-opened */
+    case FolderTypeLightNetlifyOpened = 'vscode-icons:folder-type-light-netlify-opened';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-node */
     case FolderTypeLightNode = 'vscode-icons:folder-type-light-node';
 
@@ -4608,6 +4698,12 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-skill-opened */
     case FolderTypeLightSkillOpened = 'vscode-icons:folder-type-light-skill-opened';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-tanstack */
+    case FolderTypeLightTanstack = 'vscode-icons:folder-type-light-tanstack';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-tanstack-opened */
+    case FolderTypeLightTanstackOpened = 'vscode-icons:folder-type-light-tanstack-opened';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-zed */
     case FolderTypeLightZed = 'vscode-icons:folder-type-light-zed';
@@ -4746,6 +4842,12 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-mysql-opened */
     case FolderTypeMysqlOpened = 'vscode-icons:folder-type-mysql-opened';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-neon */
+    case FolderTypeNeon = 'vscode-icons:folder-type-neon';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-neon-opened */
+    case FolderTypeNeonOpened = 'vscode-icons:folder-type-neon-opened';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-netlify */
     case FolderTypeNetlify = 'vscode-icons:folder-type-netlify';
@@ -4915,6 +5017,12 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-route-opened */
     case FolderTypeRouteOpened = 'vscode-icons:folder-type-route-opened';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-rubygems */
+    case FolderTypeRubygems = 'vscode-icons:folder-type-rubygems';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-rubygems-opened */
+    case FolderTypeRubygemsOpened = 'vscode-icons:folder-type-rubygems-opened';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-sass */
     case FolderTypeSass = 'vscode-icons:folder-type-sass';
 
@@ -4938,6 +5046,12 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-seedkit-opened */
     case FolderTypeSeedkitOpened = 'vscode-icons:folder-type-seedkit-opened';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-semgrep */
+    case FolderTypeSemgrep = 'vscode-icons:folder-type-semgrep';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-semgrep-opened */
+    case FolderTypeSemgrepOpened = 'vscode-icons:folder-type-semgrep-opened';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-server */
     case FolderTypeServer = 'vscode-icons:folder-type-server';
@@ -5028,6 +5142,12 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-swagger-opened */
     case FolderTypeSwaggerOpened = 'vscode-icons:folder-type-swagger-opened';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-tanstack */
+    case FolderTypeTanstack = 'vscode-icons:folder-type-tanstack';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-tanstack-opened */
+    case FolderTypeTanstackOpened = 'vscode-icons:folder-type-tanstack-opened';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-tauri */
     case FolderTypeTauri = 'vscode-icons:folder-type-tauri';
