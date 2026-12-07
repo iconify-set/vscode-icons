@@ -877,6 +877,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-fantasticon */
     case FileTypeFantasticon = 'vscode-icons:file-type-fantasticon';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-fastlane */
+    case FileTypeFastlane = 'vscode-icons:file-type-fastlane';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-fastly */
     case FileTypeFastly = 'vscode-icons:file-type-fastly';
 
@@ -4326,6 +4329,12 @@ enum VscodeIcons: string
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-expo-opened */
     case FolderTypeExpoOpened = 'vscode-icons:folder-type-expo-opened';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-fastlane */
+    case FolderTypeFastlane = 'vscode-icons:folder-type-fastlane';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-fastlane-opened */
+    case FolderTypeFastlaneOpened = 'vscode-icons:folder-type-fastlane-opened';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-favicon */
     case FolderTypeFavicon = 'vscode-icons:folder-type-favicon';
