@@ -3178,6 +3178,9 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-ruff */
     case FileTypeRuff = 'vscode-icons:file-type-ruff';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-rumdl */
+    case FileTypeRumdl = 'vscode-icons:file-type-rumdl';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:file-type-rust */
     case FileTypeRust = 'vscode-icons:file-type-rust';
 
@@ -4729,10 +4732,16 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-node-opened */
     case FolderTypeLightNodeOpened = 'vscode-icons:folder-type-light-node-opened';
 
-    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-ocx */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-ocx
+     */
     case FolderTypeLightOcx = 'vscode-icons:folder-type-light-ocx';
 
-    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-ocx-opened */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-ocx-opened
+     */
     case FolderTypeLightOcxOpened = 'vscode-icons:folder-type-light-ocx-opened';
 
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-light-opencode */
