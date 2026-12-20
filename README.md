@@ -49,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `vscode-icons` |
-| Icons | 1,794 |
+| Icons | 1,796 |
 | Deprecated icons | 11 (hidden by Iconify, still rendered) |
 | Author | [Roberto Huertas](https://github.com/vscode-icons/vscode-icons) |
 | License | [MIT](https://github.com/vscode-icons/vscode-icons/blob/master/LICENSE) (`MIT`) |

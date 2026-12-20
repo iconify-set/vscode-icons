@@ -5020,6 +5020,12 @@ enum VscodeIcons: string
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-paket-opened */
     case FolderTypePaketOpened = 'vscode-icons:folder-type-paket-opened';
 
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-patch */
+    case FolderTypePatch = 'vscode-icons:folder-type-patch';
+
+    /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-patch-opened */
+    case FolderTypePatchOpened = 'vscode-icons:folder-type-patch-opened';
+
     /** @see https://icones.js.org/collection/vscode-icons?icon=vscode-icons:folder-type-php */
     case FolderTypePhp = 'vscode-icons:folder-type-php';
 
